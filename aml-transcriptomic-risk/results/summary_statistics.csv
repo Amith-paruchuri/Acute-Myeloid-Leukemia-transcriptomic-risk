@@ -1,0 +1,14 @@
+metric,value
+dataset,TCGA-LAML (dbGaP phs000178)
+n_patients,172
+method,Adjusted Cox screen + LASSO survival regression
+c_index_clinical_only,0.69
+c_index_clinical_plus_transcriptomic,0.82
+lrt_chisq,98.7
+lrt_p_value,<2.2e-16
+KM_poor_cytogenetic_p,0.0075
+KM_intermediate_cytogenetic_p,<0.0001
+KM_favorable_cytogenetic_p,0.00072
+top_GO_term,regulation of leukocyte differentiation
+conference,ASCO 2024
+journal,JCO (submitted)
